@@ -13,7 +13,7 @@ navigationCompose = "2.10.2"
 datastore = "1.2.1"
 
 # DI / Persistence
-hilt = "2.60.1"
+hilt = "2.61"
 hiltNavigationCompose = "1.4.0"
 room = "2.8.5"
 sqlcipher = "4.19.1"
